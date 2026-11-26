@@ -24,6 +24,16 @@ Claude picks the right skill on its own. Just ask, e.g. *"create a flake for thi
 
 Courses and trainings at [nix.institute](https://nix.institute).
 
+## License
+
+Copyright © 2026 Applicative Systems GmbH. Free to use, share and adapt under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit Nixcademy.
+The Nixcademy and nix.institute names and logos are not covered by this license.
+See [LICENSE](LICENSE).
+
+By contributing to this repository, you agree that your contributions are licensed
+under the same terms.
+
 ## Development
 
 ```sh
