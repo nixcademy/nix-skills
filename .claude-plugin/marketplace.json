@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "nixcademy",
+  "description": "Nix, NixOS and flakes expertise for Claude, from Nixcademy",
+  "owner": { "name": "Nixcademy", "url": "https://nixcademy.com" },
+  "plugins": [
+    {
+      "name": "nix",
+      "source": "./plugins/nix",
+      "description": "Create and refactor flake.nix files the Nixcademy way: minimal boilerplate, no helper inputs, the right structure for your project.",
+      "category": "development"
+    }
+  ]
+}

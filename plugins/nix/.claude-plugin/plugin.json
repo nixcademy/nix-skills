@@ -1,0 +1,10 @@
+{
+  "name": "nix",
+  "description": "Create and refactor flake.nix files the Nixcademy way: minimal boilerplate, no helper inputs, the right structure for your project.",
+  "version": "0.1.0",
+  "author": { "name": "Nixcademy", "url": "https://nixcademy.com" },
+  "homepage": "https://nixcademy.com",
+  "repository": "https://github.com/nixcademy/nix-skills",
+  "license": "MIT",
+  "keywords": ["nix", "nixos", "flakes", "nixpkgs", "devops"]
+}
