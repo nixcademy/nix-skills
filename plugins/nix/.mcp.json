@@ -2,7 +2,7 @@
   "mcpServers": {
     "nix-institute": {
       "type": "http",
-      "url": "${NIX_INSTITUTE_MCP_URL:-https://nix.institute/mcp}"
+      "url": "https://nix.institute/mcp"
     }
   }
 }

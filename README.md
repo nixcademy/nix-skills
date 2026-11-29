@@ -51,8 +51,9 @@ claude plugin validate plugins/nix     # plugin, skills
 claude --plugin-dir plugins/nix        # try local changes
 ```
 
-To point the MCP server at a development instance of nix.institute:
+The plugin's MCP server always points at https://nix.institute/mcp (the directory requires a
+fixed URL). To test against a development instance, add it as a separate server:
 
 ```sh
-NIX_INSTITUTE_MCP_URL=https://<your-tunnel>.ngrok-free.dev/mcp claude --plugin-dir plugins/nix
+claude mcp add --transport http nix-institute-dev https://<your-tunnel>.ngrok-free.dev/mcp
 ```
