@@ -7,7 +7,7 @@
     {
       "name": "nix",
       "source": "./plugins/nix",
-      "description": "Create and refactor flake.nix files the Nixcademy way: minimal boilerplate, no helper inputs, the right structure for your project.",
+      "description": "Create and refactor flake.nix files the Nixcademy way: minimal boilerplate, no helper inputs, the right structure for your project. Optional sign-in to nix.institute lets Claude look up Nixcademy content such as the Nix Anti-Patterns book.",
       "category": "development"
     }
   ]
