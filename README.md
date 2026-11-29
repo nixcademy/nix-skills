@@ -20,6 +20,15 @@ In Claude Code:
 Claude picks the right skill on its own. Just ask, e.g. *"create a flake for this project"* or
 *"clean up my flake.nix"*.
 
+The skills work without an account. Sign in to nix.institute for more: run
+`/mcp`, pick `plugin:nix:nix-institute` and choose *Authenticate*.
+
+| | You get |
+| --- | --- |
+| No account | The skills above |
+| Free account | Claude can use all free content on nix.institute, such as this month's free recipe from the *Nix Anti-Patterns* book |
+| Customer | Everything you bought, as soon as you buy it |
+
 ## Want to go deeper?
 
 Courses and trainings at [nix.institute](https://nix.institute).
@@ -40,4 +49,10 @@ under the same terms.
 claude plugin validate .               # marketplace manifest
 claude plugin validate plugins/nix     # plugin, skills
 claude --plugin-dir plugins/nix        # try local changes
+```
+
+To point the MCP server at a development instance of nix.institute:
+
+```sh
+NIX_INSTITUTE_MCP_URL=https://<your-tunnel>.ngrok-free.dev/mcp claude --plugin-dir plugins/nix
 ```
