@@ -1,7 +1,7 @@
 {
   "name": "nix",
   "description": "Create and refactor flake.nix files the Nixcademy way: minimal boilerplate, no helper inputs, the right structure for your project. Optional sign-in to nix.institute lets Claude look up Nixcademy content such as the Nix Anti-Patterns book.",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "author": { "name": "Nixcademy", "url": "https://nixcademy.com" },
   "homepage": "https://nixcademy.com",
   "repository": "https://github.com/nixcademy/nix-skills",
