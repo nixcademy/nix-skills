@@ -16,6 +16,7 @@ In Claude Code:
 | Skill | Helps with |
 | --- | --- |
 | `nix:flakes` | Creating and refactoring flake.nix files the Nixcademy way |
+| `nix:formatting` | `nix fmt`, treefmt, and formatting checks in `nix flake check` |
 
 Claude picks the right skill on its own. Just ask, e.g. *"create a flake for this project"* or
 *"clean up my flake.nix"*.
