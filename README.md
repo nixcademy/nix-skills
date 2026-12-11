@@ -43,18 +43,3 @@ See [LICENSE](LICENSE).
 
 By contributing to this repository, you agree that your contributions are licensed
 under the same terms.
-
-## Development
-
-```sh
-claude plugin validate .               # marketplace manifest
-claude plugin validate plugins/nix     # plugin, skills
-claude --plugin-dir plugins/nix        # try local changes
-```
-
-The plugin's MCP server always points at https://nix.institute/mcp (the directory requires a
-fixed URL). To test against a development instance, add it as a separate server:
-
-```sh
-claude mcp add --transport http nix-institute-dev https://<your-tunnel>.ngrok-free.dev/mcp
-```
