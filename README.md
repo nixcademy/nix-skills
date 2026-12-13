@@ -4,12 +4,47 @@ Nix, NixOS and flakes expertise for Claude Code, from [Nixcademy](https://nixcad
 
 ## Install
 
-In Claude Code:
+Run these once, inside your agent.
+
+**Claude Code** ([plugin docs](https://code.claude.com/docs/en/discover-plugins))
 
 ```
 /plugin marketplace add nixcademy/nix-skills
 /plugin install nix@nixcademy
+/reload-plugins
 ```
+
+**Oh My Pi** ([plugin docs](https://omp.sh/docs/plugins))
+
+```
+/marketplace add nixcademy/nix-skills
+/marketplace install nix@nixcademy
+/reload-plugins
+```
+
+## Update
+
+We update the skills often. Pull the latest version like this:
+
+**Claude Code**, from your shell:
+
+```
+claude plugin marketplace update nixcademy
+claude plugin update nix@nixcademy
+```
+
+Then run `/reload-plugins` in open sessions. Or turn on auto-update once and forget about it:
+`/plugin`, tab *Marketplaces*, pick `nixcademy`, *Enable auto-update*.
+
+**Oh My Pi**, inside omp:
+
+```
+/marketplace update nixcademy
+/marketplace upgrade nix@nixcademy
+/reload-plugins
+```
+
+Or turn on auto-update once, from your shell: `omp config set marketplace.autoUpdate auto`.
 
 ## What you get
 
@@ -22,10 +57,15 @@ In Claude Code:
 Claude picks the right skill on its own. Just ask, e.g. *"create a flake for this project"* or
 *"clean up my flake.nix"*.
 
-The skills work without an account. Sign in to nix.institute for more: run
-`/mcp`, pick `plugin:nix:nix-institute` and choose *Authenticate*. Other agents: use their MCP
-sign-in command. If you installed the plugin during a session, restart your agent first, so it
-loads the plugin's MCP server.
+The skills work without an account. Sign in to nix.institute for more:
+
+- **Claude Code:** run `/mcp`, pick `plugin:nix:nix-institute` and choose *Authenticate*
+  ([MCP docs](https://code.claude.com/docs/en/mcp)).
+- **Oh My Pi:** run `/mcp reauth nix-institute` ([MCP docs](https://omp.sh/docs/mcp)). If that
+  name isn't found, `/mcp list` shows the right one.
+- **Other agents:** use their MCP sign-in command.
+
+If the server doesn't show up, run `/reload-plugins` or restart your agent.
 Working over SSH? The sign-in ends on a `localhost` redirect: paste that URL back into your
 client, or forward the callback port (`ssh -L <port>:localhost:<port> …`).
 
