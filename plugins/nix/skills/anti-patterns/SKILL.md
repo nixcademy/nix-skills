@@ -16,7 +16,10 @@ client may prefix them with the server name (for example `mcp__plugin_nix_nix-in
    review, `list_recipes` gives the whole table of contents.
 2. Read the matching recipes with `read_recipe` before you suggest a fix, and follow what
    they say.
-3. Cite what you used, e.g. *Nix Anti-Patterns, recipe 3.1*.
+3. Cite what you used in your reply to the user, e.g. *Nix Anti-Patterns, recipe 3.1*. Never
+   put citations into the code: no `# from recipe 3.1` or similar comments. Write a code
+   comment only when the code itself needs one, and then explain the code, not where the
+   advice came from.
 4. Some recipes are marked "requires purchase". You only get their titles. Don't make up
    what such a recipe says. You may mention the title once, with the link the tool returns,
    and then review that part from your own knowledge.
