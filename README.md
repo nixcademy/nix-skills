@@ -17,12 +17,17 @@ In Claude Code:
 | --- | --- |
 | `nix:flakes` | Creating and refactoring flake.nix files the Nixcademy way |
 | `nix:formatting` | `nix fmt`, treefmt, and formatting checks in `nix flake check` |
+| `nix:anti-patterns` | Reviewing Nix code against the *Nix Anti-Patterns* book (needs sign-in, see below) |
 
 Claude picks the right skill on its own. Just ask, e.g. *"create a flake for this project"* or
 *"clean up my flake.nix"*.
 
 The skills work without an account. Sign in to nix.institute for more: run
-`/mcp`, pick `plugin:nix:nix-institute` and choose *Authenticate*.
+`/mcp`, pick `plugin:nix:nix-institute` and choose *Authenticate*. Other agents: use their MCP
+sign-in command. If you installed the plugin during a session, restart your agent first, so it
+loads the plugin's MCP server.
+Working over SSH? The sign-in ends on a `localhost` redirect: paste that URL back into your
+client, or forward the callback port (`ssh -L <port>:localhost:<port> …`).
 
 | | You get |
 | --- | --- |
