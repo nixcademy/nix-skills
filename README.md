@@ -52,6 +52,7 @@ Or turn on auto-update once, from your shell: `omp config set marketplace.autoUp
 | --- | --- |
 | `nix:flakes` | Creating and refactoring flake.nix files the Nixcademy way |
 | `nix:formatting` | `nix fmt`, treefmt, and formatting checks in `nix flake check` |
+| `nix:docs` | Looking up NixOS options and the NixOS and Nixpkgs manuals for your nixpkgs release |
 | `nix:anti-patterns` | Reviewing Nix code against the *Nix Anti-Patterns* book (needs sign-in, see below) |
 
 Claude picks the right skill on its own. Just ask, e.g. *"create a flake for this project"* or
