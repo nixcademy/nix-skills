@@ -1,7 +1,6 @@
 ---
 name: docs
 description: Look up packages, lib functions, the official NixOS and Nixpkgs manuals and every NixOS option, for the exact nixpkgs the project uses, by asking the project's own Nix and mddocs.nix.center. Use before adding a package by name, searching for one or overriding one, before writing or changing NixOS configuration or modules (services.*, networking.*, boot.*, systemd.*, users.*), before using a nixpkgs build helper, fetcher or lib function (buildGoModule, buildPythonPackage, rustPlatform, fetchFromGitHub, lib.*, overrides, cross-compilation), when an option or attribute is unknown, renamed or removed, and when upgrading between NixOS releases.
-allowed-tools: Bash(curl -sL --compressed https://mddocs.nix.center/*) Bash(nix eval *) Bash(nix search *) Bash(nix build --dry-run *)
 ---
 
 # NixOS and Nixpkgs docs
